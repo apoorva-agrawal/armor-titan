@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "armor-titan",
+    "slug": "armor-titan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "armor-titan",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.armortitan.app",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "This app uses HealthKit to display your health and fitness data.",
+        "NSHealthUpdateUsageDescription": "This app uses HealthKit to record your health and fitness data.",
+        "NSCameraUsageDescription": "This app uses the camera to take progress photos.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photos to upload progress images."
+      }
+    },
+    "android": {
+      "package": "com.armortitan.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera for progress photos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos for progress tracking."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff"
+        }
+      ]
+    ]
+  }
+}
